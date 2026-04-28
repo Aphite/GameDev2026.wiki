@@ -1,0 +1,1 @@
+Score system is ambiguous and needs a revamp. Currently, the collectible powerups are serving as the "score" which doesn't seem correct (the powerups share the collectible script that increments the score). I recommend to swap the easter eggs as the score incrementing collectible.
